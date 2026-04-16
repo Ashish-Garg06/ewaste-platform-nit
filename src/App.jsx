@@ -328,7 +328,7 @@ const EWastePlatform = () => {
 
               <div className="border border-gray-200 rounded-xl p-6 text-center bg-white">
                 <img
-                  src="/team/ashish-garg.jpg"
+                  src=""
                   alt="Anshul Thakur"
                   className="w-24 h-24 mx-auto rounded-full object-cover mb-3"
                 />
